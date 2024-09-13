@@ -39,4 +39,5 @@ The CSURC offers tutoring for the following Computer Science courses:
   - CS 350 Introduction to Software Engineering
   - CS 361 Data Structures and Algorithms
   - CS 381 Introduction to Discrete Structures
-  - CS 390 Introduction to Theoretical Computer Science 
+  - CS 390 Introduction to Theoretical Computer Science
+  - CS 417 Computational Methods & Software
