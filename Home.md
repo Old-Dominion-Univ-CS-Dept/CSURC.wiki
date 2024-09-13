@@ -34,7 +34,9 @@ The CSURC offers tutoring for the following Computer Science courses:
   - CS 270 Introduction to Computer Architecture II
   - CS 252 Introduction to Unix for Programmers
   - CS 251 Programming with Java
-  - CS 253 Programming with Python
+  - CS 261 C++ for Programmers
+  - CS 261 Java for Programmers
+  - CS 263 Python for Programmers
   - CS 330 Object-Oriented Design and Programming
   - CS 350 Introduction to Software Engineering
   - CS 361 Data Structures and Algorithms
