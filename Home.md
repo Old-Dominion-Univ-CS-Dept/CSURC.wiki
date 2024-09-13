@@ -1,6 +1,24 @@
 # Computer Science Tutoring
 
-The Computer Science Undergraduate Resource Center offers tutoring for the following Computer Science courses:
+The Computer Science Undergraduate Resource Center (CSURC) offers tutoring both...
+
+  - on campus in Dragas Hall Room 1115
+  - online via Zoom
+
+The Zoom Meeting can be accessed by [using this link](https://odu.zoom.us/j/92679407829?pwd=ehtJJ5mkVmUCsEe2YGIz0yjC6y1zuY.1) or by entering the following information in your Zoom Client:
+
+  - Meeting ID: 926 7940 7829 
+  - Passcode: 966927
+
+
+# Tutoring Hours
+
+The CSURC offers tutoring from 10:00am to 5:00pm Monday through Friday.
+
+
+# Courses Supported
+
+The CSURC offers tutoring for the following Computer Science courses:
 
   - CS 115 Introduction to Computer Science with Python
   - CS 151 Introduction to Programming with Java
