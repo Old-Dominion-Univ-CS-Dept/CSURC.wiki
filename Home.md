@@ -15,6 +15,13 @@ The Zoom Meeting can be accessed by [using this link](https://odu.zoom.us/j/9267
 
 The CSURC offers tutoring from 10:00am to 5:00pm Monday through Friday.
 
+| Day of Week | Walk-In Hours | Online Tutoring                                                                |
+|:------------|:--------------|:-------------------------------------------------------------------------------|
+| Monday      | 10am - 5pm    | [Zoom](https://odu.zoom.us/j/92679407829?pwd=ehtJJ5mkVmUCsEe2YGIz0yjC6y1zuY.1) Meeting ID: 926 7940 7829 / Passcode: 966927  |
+| Tuesday     | 10am - 5pm    | [Zoom](https://odu.zoom.us/j/92679407829?pwd=ehtJJ5mkVmUCsEe2YGIz0yjC6y1zuY.1) Meeting ID: 926 7940 7829 / Passcode: 966927  |
+| Wednesday   | 10am - 5pm    | [Zoom](https://odu.zoom.us/j/92679407829?pwd=ehtJJ5mkVmUCsEe2YGIz0yjC6y1zuY.1) Meeting ID: 926 7940 7829 / Passcode: 966927  |
+| Thursday    | 10am - 5pm    | [Zoom](https://odu.zoom.us/j/92679407829?pwd=ehtJJ5mkVmUCsEe2YGIz0yjC6y1zuY.1) Meeting ID: 926 7940 7829 / Passcode: 966927  |
+| Friday      | 10am - 5pm    | [Zoom](https://odu.zoom.us/j/92679407829?pwd=ehtJJ5mkVmUCsEe2YGIz0yjC6y1zuY.1) Meeting ID: 926 7940 7829 / Passcode: 966927  |
 
 # Courses Supported
 
