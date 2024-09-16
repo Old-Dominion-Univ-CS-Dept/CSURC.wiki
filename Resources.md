@@ -17,3 +17,15 @@ This section provides shortcuts to publicly avaialble course materials and infor
 # Selected Topics
 
 This section lists resources for selected topics (e.g., Git and GitHub).
+
+  - **General**
+    - [Staying Motivated](https://www.cs.odu.edu/~tkennedy/cs315/f24/Public/stayingMotivated/index.html)
+    - [CS Degree Guidance](https://www.cs.odu.edu/~tkennedy/cs315/f24/Public/degreeGuidance/index.html)
+
+  - **Canvas Calendar**
+    - [Syncing with Google Calendar and Outlook Calendar](https://www.cs.odu.edu/~tkennedy/cs315/f24/Public/canvasCalendar/index.html)
+
+  - **Language Fundamentals**
+    - [Study Guide (C++, Java, Python, and Rust)](https://www.cs.odu.edu/~tkennedy/cs330/latest/Public/fundamentalsStudyGuide/index.html)
+
+
