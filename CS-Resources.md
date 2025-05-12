@@ -1,6 +1,6 @@
 # Course Materials
 
-This section provides shortcuts to publicly avaialble course materials and information.
+This section provides shortcuts to publicly available course materials and information.
 
 
 | Teacher    | Course | Syllabus                                                                  | Materials                                                | Supplemental                                                |
