@@ -20,7 +20,7 @@ or by entering the following information in your Zoom Client:
 | Tuesday       | 12pm - 5pm      | [Zoom](https://odu.zoom.us/j/92679407829?pwd=ehtJJ5mkVmUCsEe2YGIz0yjC6y1zuY.1) Meeting ID: 926 7940 7829 / Passcode: 966927 |
 | Wednesday     | 12pm - 5pm      | [Zoom](https://odu.zoom.us/j/92679407829?pwd=ehtJJ5mkVmUCsEe2YGIz0yjC6y1zuY.1) Meeting ID: 926 7940 7829 / Passcode: 966927 |
 | Thursday      | 2pm - 6pm       | [Zoom](https://odu.zoom.us/j/92679407829?pwd=ehtJJ5mkVmUCsEe2YGIz0yjC6y1zuY.1) Meeting ID: 926 7940 7829 / Passcode: 966927 |
->>>>>>> Update hours
+
 
 # Courses Supported
 
