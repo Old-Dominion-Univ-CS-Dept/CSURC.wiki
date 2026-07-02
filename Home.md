@@ -2,7 +2,7 @@
 
 The Computer Science Undergraduate Resource Center (CSURC) offers tutoring both...
 
-  - on campus in Dragas Hall Room 1115
+  - on campus in Monarch Hall Room 2123
   - online via Zoom
 
 The Zoom Meeting can be accessed by [using this
